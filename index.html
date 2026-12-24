@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meu ateliê | Portfólio artístico</title>
+  <link rel="icon" href="assets/img/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500&family=Shantell+Sans:wght@500&family=Young+Serif&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#inicio">Fernanda Lopes</a>
+    <nav>
+      <a href="#sobre">Sobre mim</a>
+      <a href="#destaque">Destaque</a>
+      <a href="#pinturas">Pinturas</a>
+      <a href="#grafite">Grafite</a>
+      <a href="#ceramica">Cerâmica</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="capa">
+      <div>
+        <p class="manuscrito">oii, pode entrar!</p>
+        <h1>Bem-vindo(a) ao meu ateliê</h1>
+        <p>Juntei aqui algumas das minhas artes favoritas. Dá uma olhada!</p>
+        <a class="botao" href="#destaque">Ver minhas artes</a>
+      </div>
+      <div class="mural">
+        <a href="#pinturas" class="recorte r1"><img src="assets/img/artes/pintura12.png" alt="Pintura"><span>pinturas</span></a>
+        <a href="#grafite" class="recorte r2"><img src="assets/img/artes/grafite12.jpeg" alt="Estudo em grafite"><span>desenhos</span></a>
+        <a href="#ceramica" class="recorte r3"><img src="assets/img/artes/ceramica12.png" alt="Peça de cerâmica"><span>cerâmica</span></a>
+      </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+      <figure class="foto"><img src="assets/img/Foto_artes.png" alt="Foto minha"></figure>
+      <div>
+        <h2>Sobre mim</h2>
+        <p>Meu nome é Fernanda Lopes, e a pintura faz parte da minha vida desde a infância.</p>
+        <p>Comecei a pintar ainda pequena, explorando cores e formas de maneira intuitiva, e desde então a arte se tornou minha principal forma de expressão.</p>
+        <p>Sou uma artista autodidata, desenvolvendo meu próprio estilo ao longo do tempo através da prática, da observação e da reflexão.</p>
+        <p>A seguir, apresento alguns dos meus trabalhos autorais.</p>
+      </div>
+      <figure class="foto"><img src="assets/img/foto2.png" alt="Desenho de infância"><figcaption>aos 3 anos</figcaption></figure>
+    </section>
+
+    <section id="destaque" class="destaque">
+      <figure class="arco">
+        <img src="assets/img/artes/destaque.jpeg" alt="Minha obra em destaque">
+      </figure>
+      <div>
+        <h2>Obra em destaque</h2>
+        <h3>Lacrimae Matris</h3>
+        <p>"Lágrimas de Mãe". Uma representação de Nossa Senhora (ainda em produção).</p>
+        <p class="manuscrito">Acrílica sobre tela, 50 × 40 cm, 2026</p>
+      </div>
+    </section>
+
+    <section id="pinturas">
+      <h2>Obras de arte</h2>
+      <p class="intro">Algumas destas pinturas partiram de uma referência, outras de uma ideia que surgiu sem avisar, e todas foram ganhando forma aos poucos.</p>
+      <div class="carrossel tela" data-categoria="pinturas"></div>
+    </section>
+
+    <section id="grafite" class="papel">
+      <h2>Desenhos e Grafite</h2>
+      <p class="intro">Traços, luz e sombra. Páginas do meu caderno de desenhos.</p>
+      <div class="carrossel caderno" data-categoria="grafite"></div>
+    </section>
+
+    <section id="ceramica" class="barro">
+      <h2>Cerâmica</h2>
+      <p class="intro">Atualmente, venho explorando a cerâmica, ampliando minhas possibilidades artísticas.</p>
+      <div class="carrossel prateleira" data-categoria="ceramica"></div>
+    </section>
+
+    <section id="contato">
+      <div class="bilhete">
+        <h2>Mais artes em breve!</h2>
+        <p>Gostou? Encomendas, parcerias ou só uma boa conversa sobre arte: me chama pelo email.</p>
+        <a class="botao" href="mailto:nandalopes.art@gmail.com">nandalopes.art@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><i>© Fernanda Lopes. Todos os direitos reservados.</i></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
