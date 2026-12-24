@@ -38,7 +38,7 @@ const galerias = {
 function marcarFalta(img) {
   const trocar = () => {
     img.classList.add("falta");
-    img.alt = "Coloque a imagem: " + img.getAttribute("src");
+    img.alt = "imagem: " + img.getAttribute("src");
   };
   img.addEventListener("error", trocar);
   if (img.complete && img.naturalWidth === 0 && img.getAttribute("src")) trocar();
